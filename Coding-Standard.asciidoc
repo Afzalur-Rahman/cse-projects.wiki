@@ -1,0 +1,61 @@
+
+
+HTML Coding Standards:
+
+1. Indentation:
+   - Use 2 or 4 spaces for each level of indentation in your HTML code. Consistency is key.
+
+2. HTML Structure:
+   - Use a well-structured HTML layout with appropriate elements like `<html>`, `<head>`, `<body>`, and semantic tags like `<header>`, `<nav>`, `<main>`, `<section>`, and `<footer`.
+
+3. Attribute Quotes:
+   - Use double quotes for HTML attribute values, like `<a href="https://example.com">`.
+
+4. **File Naming:
+   - Use lowercase for HTML file names, and separate words with hyphens, e.g., `index.html`, `about-us.html`.
+
+5. Comments:
+   - Add comments to explain complex sections of code or to document your code for others. Use `<!-- -->` for HTML comments.
+
+CSS Coding Standards:
+
+1. Indentation:
+   - Use 2 or 4 spaces for each level of indentation in your CSS code.
+
+2. Class and ID Names:
+   - Use lowercase for class and ID names.
+   - Use hyphens to separate words in class names,
+     example, `.my-class-name`.
+
+3. Consistent Formatting:
+   - Be consistent with your formatting. For example, if you choose to use single or double quotes for property values, stick with your choice throughout the project.
+
+4. Comments:
+   - Add comments to explain the purpose of styles, especially if they are not self-explanatory.
+
+5. Grouping Properties:
+   - Group related properties together, such as layout properties, text properties, and background properties.
+
+JavaScript (JS) Coding Standards:
+
+1. Indentation:
+   - Use 2 or 4 spaces for each level of indentation in your JavaScript code.
+
+2. Variable Naming:
+   - Use camelCase for variable and function names, 
+    example `myVariableName`, `calculateTotalCost`.
+
+3. Semicolons:
+   - Be consistent with your use of semicolons at the end of statements. It's a good practice to include them.
+
+4. Comments:
+   - Use comments to describe the purpose of functions, complex logic, or anything that might not be immediately obvious to other developers.
+
+5. Modularization:
+   - Organize your JavaScript into separate modules or files if the project becomes large. Use `import` and `export` statements where necessary.
+
+6. Event Handling:
+   - Attach event listeners in a consistent manner, either using the `addEventListener` method or inline event handlers, but not both.
+
+
+
