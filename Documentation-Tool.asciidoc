@@ -1,0 +1,56 @@
+# Documentation Tool
+
+**PHP Documentor** is a renowned open-source utility designed for crafting comprehensive API documentation directly from PHP source code. This tool excels in the extraction of intricate details pertaining to classes, interfaces, traits, functions, and constants by meticulously parsing docblock comments embedded within the source code. **PHP Documentor** is versatile, allowing for the generation of documentation in various formats such as HTML, PDF, and XML.
+
+## Key Features of PHP Documentor
+
+- **PHP 7.0+ Compatibility:** PHP Documentor is designed to seamlessly operate with PHP 7.0 and later versions, ensuring that it keeps pace with the latest PHP language features.
+
+- **Extensive Support for Modern PHP:** It fully embraces and comprehends modern PHP features, including Namespaces, Closures, and more, enhancing the accuracy and depth of the generated documentation.
+
+- **Docblock Comments:** PHP Documentor leverages docblock comments to generate comprehensive API documentation, ensuring that your codebase's functionality is well-documented.
+
+- **Class Diagrams:** This versatile tool goes a step further by offering support for generating class diagrams based on the source code. This visual representation enhances the clarity of your documentation.
+
+- **Incremental Parsing:** For large-scale projects, PHP Documentor's incremental parsing feature provides substantial performance improvements, optimizing the generation of documentation.
+
+- **Multiple Output Formats:** You have the flexibility to produce documentation in various formats, including HTML, PDF, and XML, catering to different needs and preferences.
+
+- **Customization:** PHP Documentor allows you to customize templates and configurations, enabling you to tailor the documentation to your specific project requirements.
+
+## Installation
+
+PHP Documentor can be installed through several methods:
+
+1. **Using Phive:** Execute the following command to install via Phive:
+   ```
+   phive install --force-accept-unsigned phpDocumentor
+   ```
+
+2. **Using the PHAR:** Download the phar file from the GitHub releases page and run it using PHP:
+   ```
+   php phpDocumentor.phar
+   ```
+
+3. **Via Docker:** Utilize Docker to fetch the PHP Documentor image and execute it:
+   ```
+   docker pull phpdoc/phpdoc
+   docker run --rm -v $(pwd):/data phpdoc/phpdoc
+   ```
+
+4. **Via Composer (not recommended):** Although a Composer package exists for PHP Documentor, it is not recommended due to potential conflicts with dependencies.
+
+## Getting Started
+
+Once installed, running PHP Documentor is straightforward. Employ the following command to generate documentation:
+
+```
+phpdoc run -d <SOURCE_DIRECTORY> -t <TARGET_DIRECTORY>
+```
+
+- `<SOURCE_DIRECTORY>` represents the directory where your PHP source code is located.
+- `<TARGET_DIRECTORY>` specifies the directory where the generated API documentation will be placed.
+
+For comprehensive usage examples and detailed information, consult the official [PHP Documentor documentation](https://docs.phpdoc.org/).
+
+In summary, PHP Documentor is a robust and adaptable tool for effortlessly creating API documentation from PHP source code. Its steadfast support for contemporary PHP language features and the capability to produce documentation in multiple formats make it a valuable asset for any PHP developer.
